@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abhishek Prajapati — Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="brand">Portfolio.</div>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <main class="hero">
+    <!-- LEFT -->
+    <div class="hero-left">
+      <h1 class="name">Abhishek Prajapati</h1>
+
+      <!-- Role: aligned + typing -->
+      <p class="role">
+        I'm a
+        <span class="typing-wrap" aria-hidden="false">
+          <span class="typing-text">Frontend Developer &amp; AI Enthusiast</span>
+        </span>
+      </p>
+
+      <p class="desc">
+        Seeking a challenging Software Developer position in the IT industry where I can leverage my skills in Java, Data 
+Structures, and Web Development (HTML, CSS, JavaScript) to contribute to the growth and success of the 
+organization. Currently integrating AI into real-world projects to enhance user experience.
+      </p>
+
+      <!-- CTA + social (controlled spacing) -->
+      <div class="cta-group">
+        <a class="btn" href="resume.pdf" download>Download CV</a>
+
+        <div class="social" role="list" aria-label="Social links">
+          <!-- LinkedIn (inline SVG) -->
+          <a role="listitem" class="social-link" href="https://www.linkedin.com/in/abhishek7289" target="_blank" aria-label="LinkedIn">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 9h2.8V18H6.5zM7.9 6.9a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zM11.5 9h2.7v1.2h.04c.38-.72 1.32-1.48 2.71-1.48 2.9 0 3.44 1.9 3.44 4.36V18h-2.8v-3.1c0-.74-.01-1.69-1.03-1.69-1.04 0-1.2.82-1.2 1.66V18h-2.8V9z" fill="currentColor"/></svg>
+          </a>
+
+          <!-- GitHub simple (GH letters inside circle) -->
+          <a role="listitem" class="social-link" href="https://github.com/Abhishek060403" target="_blank" aria-label="GitHub">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+              <text x="12" y="15" text-anchor="middle" font-size="9" font-family="Inter, sans-serif" fill="currentColor" font-weight="700">GH</text>
+            </svg>
+          </a>
+
+          <!-- LeetCode (code symbol) -->
+          <a role="listitem" class="social-link" href="https://leetcode.com/profile/Abhishek7289" target="_blank" aria-label="LeetCode">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+              <path d="M9 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </a>
+
+          <!-- YouTube (play triangle) -->
+          <a role="listitem" class="social-link" href="https://youtube.com/@strivediny?si=zdV1FpP2ERQ5Ug5P" target="_blank" aria-label="YouTube">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="6" width="20" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"></rect>
+              <path d="M10 9.5v5l4-2.5-4-2.5z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Info cards -->
+      <div class="info-cards">
+        <div><strong>Email:</strong> 0506cs221008@gmail.com</div>
+        <div><strong>Phone:</strong> +91 6264161009</div>
+        <div><strong>Location:</strong> Bhopal, MP</div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Profile image with glow -->
+    <div class="hero-right">
+      <div class="profile-glow" aria-hidden="false">
+        <img class="profile" src="profile.png" alt="Profile — Abhishek Prajapati">
+      </div>
+    </div>
+  </main>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am pursuing B.Tech in Computer Science &amp; Engineering at Bansal Institute of Research Technology and Science, Bhopal.
+      I enjoy building clean frontends and applying ML models to practical problems.
+      <strong>Current CGPA: 7.67</strong>
+    </p>
+
+    <div class="two-col">
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li><strong>B.Tech (CSE)</strong> — Bansal Institute (2022–2026). CGPA: 7.67</li>
+          <li><strong>12th</strong> — Govt. Excellence School Sehore (72.60%)</li>
+          <li><strong>10th</strong> — Govt. Higher Secondary School Sehore (89.75%)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Skills</h3>
+        <ul>
+          <li>Java, Data Structures</li>
+          <li>HTML, CSS, JavaScript, React</li>
+          <li>Flask, SQL</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <article class="project">
+        <h3>AI-Based UPI &amp; QR Fraud Detection</h3>
+        <p>
+          A web application that analyses UPI/QR links to detect likely fraud using machine-learning classification.
+          Frontend presents results with explanations; backend exposes ML endpoints (Flask) that return risk scores.
+        </p>
+        <p class="meta"><strong>Tech:</strong> React, JS, Flask, Scikit-learn • <strong>Role:</strong> Frontend Dev & Team Lead</p>
+      </article>
+
+      <article class="project">
+        <h3>Weather Prediction &amp; Chatbot</h3>
+        <p>
+          Responsive web app with live forecasts (OpenWeather API) plus an AI chatbot for simple weather queries.
+          Implemented a small predictor for short-term trends and an interactive chat widget.
+        </p>
+        <p class="meta"><strong>Tech:</strong> HTML/CSS, JS, Flask, OpenWeather API • <strong>Role:</strong> Frontend Dev</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section">
+    <h2>Certifications &amp; Internships</h2>
+
+    <article class="cert">
+      <h3>Infosys SpringBoard (JavaScript) — July 2025</h3>
+      <p>Core JS concepts, DOM, async programming, and small interactive app projects.</p>
+    </article>
+
+    <article class="cert">
+      <h3>HackerRank (SQL, Java) — Dec 2024</h3>
+      <p>Problem-solving and practical coding challenges to strengthen algorithmic skills.</p>
+    </article>
+
+    <article class="cert">
+      <h3>Deloitte — Data Analytics Internship (May–Jul 2025)</h3>
+      <p>Built dashboards, data cleaning and visualization tasks using Excel and Power BI for business insights.</p>
+    </article>
+
+    <article class="cert">
+      <h3>Codsoft — Web Development Internship (Apr–May 2025)</h3>
+      <p>Worked on responsive UI components and learned component-based workflows (React basics).</p>
+    </article>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="footer">
+    <div>© 2025 Abhishek Prajapati | abhishekprajapati0403@gmail.com | 6264161009</div>
+    <div class="footer-links">
+      <a href="https://github.com/Abhishek060403" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/abhishek7289" target="_blank">LinkedIn</a>
+      <a href="https://youtube.com/@strivediny" target="_blank">YouTube</a>
+    </div>
+  </footer>
+</body>
+</html>
